@@ -3,7 +3,7 @@ import requests
 
 TG_TOKEN = os.environ["TG_TOKEN"]
 TG_CHAT_ID = os.environ["TG_CHAT_ID"]
-MAX_PRICE_RUB = 1500.0  # Максимальная цена в рублях
+MAX_PRICE_RUB = 1500.0  # Ваш потолок цены в рублях
 
 def send_telegram(text):
     url = f"https://telegram.org{TG_TOKEN}/sendMessage"
